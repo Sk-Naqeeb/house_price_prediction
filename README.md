@@ -9,7 +9,7 @@ This project predicts rental prices for houses/apartments across five Indian cit
 ## Dataset
 
 - **Source:** [House Rent Dataset](https://www.kaggle.com/datasets/iamsouravbanerjee/house-rent-prediction-dataset) (Kaggle)
-- **Size:** ~4,700 property listings across Mumbai, Delhi, Kolkata, Chennai, and Hyderabad
+- **Size:** ~4,700 property listings in Kolkata
 - **Target:** `Rent` (monthly rent in ₹)
 - **Features used:** BHK, Size, Bathroom, Floor (parsed into current/total), Area Type, City, Furnishing Status, Tenant Preferred, Point of Contact
 
